@@ -1,8 +1,8 @@
+![Herd panel showing eight running subagents (names redacted)](docs/herd-panel.png)
+
 # Herd panel
 
 A Hermes Desktop plugin. One button above the composer opens a second window with a live pane for every subagent running in the current chat.
-
-![Herd panel showing eight running subagents (names redacted)](docs/herd-panel.png)
 
 Each pane shows the task, status, run time, model, last tool and the live transcript. This version is watch-only: it has no steer or stop controls.
 
